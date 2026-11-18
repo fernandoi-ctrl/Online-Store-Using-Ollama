@@ -1,0 +1,191 @@
+/* Contenedor principal */
+.cart-container {
+  background: #ffffff;
+  border: 1px solid #e3e6e6;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 420px;
+  box-shadow: 0 2px 8px rgba(15,17,17,0.08);
+   margin-top: 100px;
+}
+
+/* Header */
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.cart-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f1111;
+}
+
+/* Badge tienda */
+.cart-store-badge {
+  background: #f0f2f2;
+  color: #565959;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Estado vacío */
+.cart-empty {
+  text-align: center;
+  padding: 30px 10px;
+  color: #565959;
+}
+
+.empty-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.empty-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f1111;
+}
+
+.empty-subtext {
+  font-size: 14px;
+  color: #565959;
+}
+
+/* Lista items */
+.cart-items-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px 0;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+/* Item texto */
+.item-name {
+  font-weight: 600;
+  color: #0f1111;
+}
+
+.item-quantity {
+  color: #565959;
+  font-weight: 500;
+}
+
+.item-price {
+  font-weight: 700;
+  color: #b12704; /* rojo precio Amazon */
+}
+
+/* Botón eliminar */
+.item-remove-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #888;
+  transition: 0.2s;
+}
+
+.item-remove-btn:hover {
+  color: #b12704;
+}
+
+/* Summary */
+.cart-summary {
+  border-top: 1px solid #e7e7e7;
+  padding-top: 16px;
+}
+
+/* Total */
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.total-label {
+  font-size: 14px;
+  color: #565959;
+}
+
+.items-count {
+  font-size: 12px;
+  color: #565959;
+}
+
+.total-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #b12704;
+}
+
+/* Botón checkout estilo Amazon */
+.checkout-btn {
+  width: 100%;
+  background: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 999px;
+  padding: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.checkout-btn:hover {
+  background: #f7ca00;
+}
+
+/* Nota */
+.checkout-note {
+  text-align: center;
+  font-size: 12px;
+  color: #565959;
+  margin-top: 8px;
+}
+.empty-cart-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #ff4d4d, #ff1a1a);
+  color: white;
+
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.25);
+  transition: all 0.25s ease;
+}
+
+.empty-cart-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 0, 0, 0.35);
+}
+
+.empty-cart-btn:active {
+  transform: scale(0.97);
+}
+
+.empty-cart-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

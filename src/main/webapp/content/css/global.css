@@ -1,0 +1,18 @@
+/* Estilos para el modal de login */
+#login-page .modal-content {
+  border-radius: 10px;
+}
+
+#login-page .modal-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+
+#login-page .btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+#login-page .btn-link {
+  color: #6c757d;
+}

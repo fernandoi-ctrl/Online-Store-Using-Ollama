@@ -1,0 +1,169 @@
+// // .taura-footer {
+// //   position: fixed;
+// //   bottom: 0;
+// //   left: 0;
+// //   width: 100%;
+
+// //   display: flex;
+// //   justify-content: space-around;
+// //   align-items: center;
+
+// //   padding: 10px 0;
+
+// //   background: linear-gradient(180deg, #1a1a1a, #111);
+// //   border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+// //   backdrop-filter: blur(10px);
+// //   z-index: 999;
+// // }
+
+// // .footer-btn {
+// //   display: flex;
+// //   flex-direction: column;
+// //   align-items: center;
+// //   gap: 4px;
+
+// //   background: transparent;
+// //   border: none;
+
+// //   color: #888;
+// //   font-size: 12px;
+// //   cursor: pointer;
+
+// //   transition: all 0.25s ease;
+
+// //   svg {
+// //     transition: transform 0.2s ease;
+// //   }
+
+// //   &:hover {
+// //     color: #ff9900;
+
+// //     svg {
+// //       transform: scale(1.15);
+// //     }
+// //   }
+
+// //   &.active {
+// //     color: #ff9900;
+
+// //     svg {
+// //       transform: scale(1.2);
+// //       filter: drop-shadow(0 0 6px rgba(255, 153, 0, 0.6));
+// //     }
+// //   }
+// // }
+// // /* ICONO ACTIVO - TAURA STYLE */
+// // .footer button.active,
+// // .footer-icon.active {
+// //   color: #ffd814;
+// //   transform: translateY(-2px);
+// // }
+
+// // /* Glow amarillo suave */
+// // .footer button.active svg,
+// // .footer-icon.active svg {
+// //   filter: drop-shadow(0 0 6px rgba(255, 216, 20, 0.6));
+// // }
+
+// // /* Texto activo */
+// // .footer button.active span,
+// // .footer-icon.active span {
+// //   color: #ffd814;
+// //   font-weight: 600;
+// // }
+
+// // /* Animación suave */
+// // .footer button,
+// // .footer-icon {
+// //   transition: all 0.25s ease;
+// // }
+// /* ACTIVE TAB - TAURA ORIGINAL */
+// .footer button.active,
+// .footer-icon.active {
+//   color: #ffd814;
+//   transform: translateY(-1px);
+// }
+
+// /* Texto activo */
+// .footer button.active span,
+// .footer-icon.active span {
+//   color: #ffd814;
+// }
+
+// /* Transición suave */
+// .footer button,
+// .footer-icon {
+//   transition: color 0.2s ease, transform 0.2s ease;
+// }
+/* ===== FOOTER TAURA APP ===== */
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  background: #0f1111; /* negro Taura */
+  border-top: 1px solid #232f3e;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  height: 64px;
+  padding: 6px 0;
+
+  z-index: 999;
+}
+
+/* BOTONES */
+.footer button,
+.footer-icon {
+  flex: 1;
+  background: transparent;
+  border: none;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: #9ca3af; /* gris base */
+  font-size: 12px;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+/* ICONOS */
+.footer svg,
+.footer-icon svg {
+  width: 22px;
+  height: 22px;
+  margin-bottom: 2px;
+}
+
+/* ===== ACTIVE TAURA ===== */
+.footer button.active,
+.footer-icon.active {
+  color: #ffd814;
+  transform: translateY(-1px);
+}
+
+.footer button.active span,
+.footer-icon.active span {
+  color: #ffd814;
+}
+
+/* ===== HOVER ===== */
+.footer button:hover,
+.footer-icon:hover {
+  color: #f7ca00;
+}
+
+/* ===== SAFE SPACE PARA APP ===== */
+/* Para que el contenido no quede tapado */
+body {
+  padding-bottom: 70px;
+}

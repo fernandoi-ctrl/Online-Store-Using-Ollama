@@ -1,0 +1,230 @@
+/* === PAGE WRAPPER (evita header jhipster) === */
+.mall-page {
+  padding-top: 5px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+/* === CONTENEDOR GENERAL CENTRADO === */
+.mall-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.favorite-heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 22px;
+  cursor: pointer;
+}
+/* === TITULO === */
+.store-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* === TOGGLE CENTRADO === */
+.toggle-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+/* === MAP WRAPPER === */
+.mall-map-wrapper {
+  position: relative;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* === IMAGEN GRANDE Y RESPONSIVE === */
+.mall-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* === AREAS CLICKABLES === */
+.store-area {
+  position: absolute;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+/* Glow effect SOLO hover */
+.store-area::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s ease;
+
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 220, 120, 0.6) 0%,
+    rgba(255, 200, 0, 0.3) 35%,
+    rgba(255, 180, 0, 0.15) 60%,
+    transparent 80%
+  );
+
+  mix-blend-mode: screen;
+}
+
+.store-area:hover::after {
+  opacity: 1;
+}
+
+/* === POSICIONES TIENDAS === */
+.store-oxxo {
+  top: 4%;
+  left: 6%;
+  width: 27%;
+  height: 22%;
+}
+
+.store-soriana {
+  top: 4%;
+  left: 52%;
+  width: 40%;
+  height: 24%;
+}
+
+.store-tech {
+  top: 40%;
+  left: 3%;
+  width: 28%;
+  height: 30%;
+}
+
+.store-walmart {
+  top: 48%;
+  left: 62%;
+  width: 39%;
+  height: 30%;
+}
+
+/* === TOGGLE SWITCH === */
+.toggle-label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.toggle-label.active {
+  color: #111;
+  font-weight: 600;
+}
+
+.toggle-switch {
+  width: 56px;
+  height: 30px;
+  border-radius: 999px;
+  border: none;
+  background: #e0e0e0;
+  position: relative;
+  cursor: pointer;
+  transition: background .25s ease;
+}
+
+.toggle-switch.active {
+  background: #ff9900;
+}
+
+.toggle-circle {
+  width: 24px;
+  height: 24px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 4px;
+  transition: transform .25s ease;
+}
+
+.toggle-switch.active .toggle-circle {
+  transform: translateX(26px);
+}
+.store-meat {
+  top: 30%;
+  left: 3%;
+  width: 16%;
+  height: 40%;
+}
+
+.store-fruit {
+  top: 30%;
+  left: 20%;
+  width: 17%;
+  height: 40%;
+}
+
+.store-burger {
+  top: 30%;
+  left: 44%;
+  width: 18%;
+  height: 40%;
+}
+
+.store-cafe {
+  top: 30%;
+  left: 69%;
+  width: 28%;
+  height: 40%;
+}
+
+.mall-map-container {
+  position: relative;
+}
+
+
+.mall-map-container .store-oxxo,
+.mall-map-container .store-soriana,
+.mall-map-container .store-tech,
+.mall-map-container .store-walmart,
+.mall-map-container .store-cafe,
+.mall-map-container .store-burger {
+  position: absolute;
+  cursor: pointer;
+}
+.store-fashion {
+    top: 10%;
+  left: 10%;
+  width: 30%;
+  height: 30%;
+}
+
+/* Game Zone */
+.store-game {
+  top: 10%;
+  left: 60%;
+  width: 30%;
+  height: 30%;
+}
+
+/* Farmacia */
+.store-pharmacy {
+  top: 67%;
+  left: 7%;
+  width: 30%;
+  height: 30%;
+}
+
+/* Pet Store */
+.store-pet {
+  top: 67%;
+  left: 63%;
+  width: 30%;
+  height: 30%;
+}

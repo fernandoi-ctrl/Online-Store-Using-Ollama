@@ -1,0 +1,139 @@
+.product-detail-container {
+  margin-top: 90px;
+  padding: 30px;
+  // background: #eaeded;
+}
+
+/* MAIN SECTION */
+.product-main {
+  display: flex;
+  gap: 40px;
+  background: white;
+  padding: 30px;
+  border-radius: 6px;
+  max-width: 1200px;
+  margin: auto;
+  color:#242424;
+}
+
+/* IMAGE ZOOM */
+.image-container {
+  width: 500px;
+  height: 500px;
+  background-size: 150%;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: 1px solid #ddd;
+  cursor: zoom-in;
+}
+
+/* INFO */
+.product-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.product-info h1 {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.price {
+  font-size: 28px;
+  color: #b12704;
+  font-weight: 700;
+}
+
+.stock.in {
+  color: #007600;
+}
+
+.stock.out {
+  color: #b12704;
+}
+
+.product-info button {
+  width: 200px;
+  background: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 20px;
+  padding: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.product-info button:hover {
+  background: #f7ca00;
+}
+
+/* RECOMMENDED */
+.recommended-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  color:#242424;
+}
+
+.recommended-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.recommended-card {
+  background: white;
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: center;
+  transition: 0.2s;
+  cursor: pointer;
+  font-weight: 500;
+  color:#000;
+}
+/* WRAPPER */
+.zoom-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+/* IMAGE */
+.zoom-image-container {
+  position: relative;
+  width: 450px;
+  height: 450px;
+  border: 1px solid #ddd;
+  overflow: hidden;
+}
+
+.zoom-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* LENS */
+.zoom-lens {
+  position: absolute;
+  border: 2px solid #000;
+  background: rgba(255,255,255,0.3);
+  pointer-events: none;
+}
+
+/* RESULT */
+.zoom-result {
+  width: 450px;
+  height: 450px;
+  border: 1px solid #ddd;
+  background-repeat: no-repeat;
+  background-size: 200%;
+}
+.recommended-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.recommended-card img {
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}

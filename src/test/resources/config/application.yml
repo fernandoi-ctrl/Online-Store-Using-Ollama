@@ -1,0 +1,49 @@
+spring:
+  application:
+    name: taura
+  
+  # === CONFIGURACIÓN DE SPRING AI OLLAMA ===
+  ai:
+    ollama:
+      base-url: http://localhost:11434  # URL por defecto donde corre Ollama en tu máquina
+      chat:
+        options:
+          model: llama3                 # El modelo exacto que descargaste con 'ollama run <model>'
+  # ========================================
+
+  liquibase:
+    contexts: test
+  jackson:
+    serialization:
+      write-durations-as-timestamps: false
+  mail:
+    host: localhost
+  main:
+    allow-bean-definition-overriding: true
+  messages:
+    basename: i18n/messages
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          authority-prefix: ''
+          authorities-claim-name: auth
+  task:
+    execution:
+      thread-name-prefix: taura-task-
+      pool:
+        core-size: 1
+        max-size: 50
+        queue-capacity: 10000
+    scheduling:
+      thread-name-prefix: taura-scheduling-
+      pool:
+        size: 20
+  thymeleaf:
+    mode: HTML
+
+server:
+  port: 10344
+  address: localhost
+
+# ... (El resto de tus propiedades jhipster se mantienen igual debajo)
