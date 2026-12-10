@@ -8,6 +8,10 @@ import com.storecomp.taura.domain.Product;
 import com.storecomp.taura.domain.Store;
 
 public interface ProductRepository extends JpaRepository<Product,Long> {
-      List<Product> findByStoreId(Long id);
-      List<Product> findAllByName(String productName);
+      List<Product> findByStoreId(Long id); // exactos (los que ya tenías)
+      List<Product> findAllByName(String name);
+
+      // coincidencia parcial en nombre O descripción
+      // Búsqueda parcial: "jarabe" encontrará "Jarabe para la tos", "JARABE", etc.
+      List<Product> findByNameContainingIgnoreCase(String name);
 }

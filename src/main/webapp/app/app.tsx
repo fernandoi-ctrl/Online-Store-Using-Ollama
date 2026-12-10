@@ -18,6 +18,7 @@ import Profile from './components/Profile';
 import { useAppSelector } from './config/store';
 import AdminOrders from './components/AdminOrders';
 import Product from './components/Product';
+import ChatWidget from './components/ChatWidgets';
 
 export default function App() {
   const { stores, handleSelectStore } = useStore();
@@ -82,6 +83,7 @@ export default function App() {
         </Routes>
       </main>
       <TauraFooter />
+      <ChatWidget />
     </>
   );
 }
